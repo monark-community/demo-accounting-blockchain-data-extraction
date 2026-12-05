@@ -8,7 +8,7 @@ It is Monark community tooling for DAO and student-association treasurers, freel
 
 ## Run it locally
 
-Requirements: Node 24 and pnpm 10.
+Requirements: Node 24.22.1 or newer on the 24 line and pnpm 10.
 
 ```bash
 pnpm install
@@ -68,7 +68,7 @@ docs/                    site plan, asset credits, screenshots
 
 ## Deploy to Vercel
 
-Import the repository in Vercel with the framework defaults (Next.js, `pnpm install`, `pnpm build`). No `vercel.json` and no environment variables are required; every page prerenders. Node is pinned to 22.x in `package.json`.
+Import the repository in Vercel with the framework defaults (Next.js, `pnpm install`, `pnpm build`). No `vercel.json` and no environment variables are required; every page prerenders. Node is pinned to 24.x in `package.json`. `pnpm build` and `pnpm start` stop on a Node release exposed to CVE-2026-111497, which on the 24 line means anything older than 24.22.1.
 
 ## Credits
 
